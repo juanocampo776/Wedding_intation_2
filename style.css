@@ -504,7 +504,7 @@ a {
 .hero {
     position: relative;
     height: 100vh;
-    background: url('img/hero_bg.webp') center/cover no-repeat;
+    background: url('img/DSCF3350_websize.JPG.jpeg') center/cover no-repeat;
     background-attachment: fixed;
     /* Parallax Magic */
     display: flex;
